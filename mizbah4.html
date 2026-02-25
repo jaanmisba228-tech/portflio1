@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajaz Hussain | Visionary Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body, html {
+            height: 100%;
+            font-family: 'Poppins', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section with Parallax Background */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), 
+                        url('https://i.ibb.co/CKy9yFgN/IMG-0809.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .name-container {
+            border-right: 4px solid #38bdf8;
+            white-space: nowrap;
+            overflow: hidden;
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2rem, 8vw, 5rem);
+            color: #fff;
+            letter-spacing: 10px;
+            animation: typing 3.5s steps(15, end), blink 0.75s step-end infinite;
+        }
+
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink { from, to { border-color: transparent } 50% { border-color: #38bdf8 } }
+
+        /* Top Contact Info Overlay */
+        .top-info {
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 50px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .info-item {
+            font-size: 0.9rem;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .info-item:hover { color: #fff; transform: translateY(-2px); }
+
+        /* Sections Layout */
+        .page-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 10%;
+            border-bottom: 1px solid #111;
+        }
+
+        .content-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .image-container img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 0 40px rgba(56, 189, 248, 0.2);
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: #fff;
+            text-transform: uppercase;
+            border-bottom: 3px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        p { font-size: 1.1rem; line-height: 1.8; color: #ccc; margin-bottom: 20px; }
+
+        .tag {
+            display: inline-block;
+            color: #38bdf8;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid #38bdf8;
+            padding: 12px 30px;
+            transition: 0.3s;
+        }
+
+        .btn-link:hover { background: #38bdf8; color: #000; box-shadow: 0 0 20px #38bdf8; }
+
+        footer { padding: 80px; text-align: center; background: #000; color: #555; font-size: 0.9rem; }
+
+        @media (max-width: 900px) {
+            .content-box { grid-template-columns: 1fr; text-align: center; }
+            .name-container { font-size: 2.5rem; letter-spacing: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="name-container">AJAZ HUSSAIN</div>
+        
+        <p style="margin-top: 15px; letter-spacing: 5px; color: #fff; font-weight: 300;">INNOVATOR | BCI RESEARCHER | TECH EXPERT</p>
+
+        <div class="top-info">
+            <a href="tel:+919622570892" class="info-item">
+                <i class="fas fa-phone-alt"></i> +91 96225 70892
+            </a>
+            <a href="https://www.instagram.com/ajaz____hussain?igsh=ejlsajN5cG92dnF1" target="_blank" class="info-item">
+                <i class="fab fa-instagram"></i> @ajaz____hussain
+            </a>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i> Srinagar, J&K
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #000;">
+        <div class="content-box">
+            <div class="text-side">
+                <span class="tag">Main Expertise</span>
+                <h2>Brain-Machine Interaction</h2>
+                <p><b>BCI:</b> Pioneering technology that enables direct communication between the human brain and external devices. Bridging biological thought with silicon processing power.</p>
+            </div>
+            <div class="image-container">
+                <img src="https://i.ibb.co/B2mVLgdG/IMG-0805.png" alt="BCI">
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #050505;">
+        <div class="content-box">
+            <div class="image-container">
+                <img src="https://i.ibb.co/tMwswwqN/IMG-0814.jpg" alt="MIET Event">
+            </div>
+            <div class="text-side">
+                <span class="tag">Collaboration</span>
+                <h2>MSME Design Awareness</h2>
+                <p>The R&D Cell and IIC, <b>MIET</b>, in collaboration with <b>NIT Srinagar</b>, successfully conducted an Entrepreneurship Awareness Program on 6th February 2026.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #000;">
+        <div class="content-box">
+            <div class="text-side">
+                <span class="tag">Leadership</span>
+                <h2>NIT Srinagar Awareness</h2>
+                <p>Organised by the Department of Mechanical Engineering at NIT Srinagar, drawing over 110 entrepreneurs and students to explore design-led innovation.</p>
+            </div>
+            <div class="image-container">
+                <img src="https://i.ibb.co/WY60jYw/IMG-0817.png" alt="NIT News">
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #050505;">
+        <div class="content-box">
+            <div class="image-container">
+                <img src="https://i.ibb.co/zTKCs1PP/IMG-0807.jpg" alt="CNC">
+            </div>
+            <div class="text-side">
+                <span class="tag">Engineering</span>
+                <h2>Precision CNC Turning</h2>
+                <p>Showcasing high-efficiency precision turning on a <b>Fanuc CNC Machine</b>, achieving tight tolerances from roughing to finishing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #000;">
+        <div class="content-box">
+            <div class="text-side">
+                <span class="tag">Upcoming</span>
+                <h2>9-Day Solar Training</h2>
+                <p>A great opportunity for youth at <b>MSME PPDC Srinagar</b> to learn solar installation and start their own business.</p>
+            </div>
+            <div class="image-container">
+                <img src="https://i.ibb.co/p6z9wgg1/IMG-0815.jpg" alt="Solar Training">
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background: #050505;">
+        <div class="content-box">
+            <div class="image-container">
+                <img src="https://i.ibb.co/5Wbj9cR3/IMG-0808.jpg" alt="Certificate">
+            </div>
+            <div class="text-side">
+                <span class="tag">Certified</span>
+                <h2>Solar Entrepreneurship</h2>
+                <p>Successfully completed the ESDP on Solar Entrepreneurship under <b>NIESBUD</b> at MSME Technology Development Centre (PPDC).</p>
+                <a href="https://in.linkedin.com/in/ajaz-hussain-5447a7256" target="_blank" class="btn-link">LinkedIn Profile</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>AJAZ HUSSAIN | 2026 | BUILT FOR INNOVATION</p>
+    </footer>
+
+</body>
+</html>
